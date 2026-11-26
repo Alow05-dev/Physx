@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "PHYSX",
+    "slug": "physx-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B0F14"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.physx.engineering"
+    },
+    "android": {
+      "package": "com.physx.engineering"
+    }
+  }
+}
